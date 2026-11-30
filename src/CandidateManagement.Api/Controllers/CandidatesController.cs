@@ -12,7 +12,7 @@ public class CandidatesController(ICandidateService service) : ControllerBase
     public async Task<ActionResult<List<Candidate>>> GetAll() =>
        Ok(await service.GetAllAsync());
 
-    [HttpGet("{id;int}")]
+    [HttpGet("{id:int}")]
     public async Task<ActionResult<Candidate>> GetById(int id)
     {
         var candidate = await service.GetByIdAsync(id);
