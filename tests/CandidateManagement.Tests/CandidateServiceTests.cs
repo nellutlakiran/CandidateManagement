@@ -26,7 +26,7 @@ public class CandidateServiceTests
         });
 
         Assert.True(candidate.Id > 0);
-        Assert.Equal("Ravi", candidate.Name);
+        Assert.Equal("Wrong", candidate.Name);
     }
 
     [Fact]
